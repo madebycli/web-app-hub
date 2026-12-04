@@ -2434,9 +2434,9 @@ checksum = "650eef8c711430f1a879fdd01d4745a7deea475becfb90269c06775983bbf086"
 
 [[package]]
 name = "next_version"
-version = "0.3.5"
+version = "0.3.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "00a6a2b4d7d00c336f6d4f13845c85a92dac6491186b940803a7b4e29ebe7a0d"
+checksum = "73b5b879ac0139cafc0314a31eb2bb3fae637ed40b37dd1d0cc2db2923387b76"
 dependencies = [
  "git-conventional 1.1.0",
  "regex",
@@ -3313,9 +3313,9 @@ dependencies = [
 
 [[package]]
 name = "rustls"
-version = "0.23.47"
+version = "0.23.48"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4ac0e747c10d93d873fd4c50b26ef47ad92d1bfb48f6922003bb514070f6e88c"
+checksum = "86c8de8f13bac4bb046743409c751e2343621c0293a805c143ede57c5c95c3f8"
 dependencies = [
  "aws-lc-rs",
  "log",
